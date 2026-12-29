@@ -1,0 +1,9 @@
+node_modules/
+dist/
+preview/
+.pio/
+__pycache__/
+.pytest_cache/
+backend-simulator/data/
+firmware/include/secrets.h
+.DS_Store

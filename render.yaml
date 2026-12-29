@@ -1,0 +1,13 @@
+# Render Blueprint: New > Blueprint > pick this repository.
+services:
+  - type: web
+    name: auragrid
+    runtime: docker
+    region: singapore
+    plan: free            # change to starter while judges are visiting, so it never sleeps
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_KEY      # copy this into firmware/include/secrets.h
+        generateValue: true
+      - key: OPERATOR_KEY  # type this in Setup > Sensor node
+        generateValue: true

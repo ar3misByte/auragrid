@@ -1,0 +1,9 @@
+node_modules
+**/node_modules
+**/dist
+**/preview
+**/.pio
+**/__pycache__
+**/data
+.git
+firmware
